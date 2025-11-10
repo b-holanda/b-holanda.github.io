@@ -1,0 +1,66 @@
+<section class="about-me-section p-3 p-lg-5 theme-bg-light">
+  <div class="container">
+    <div class="profile-teaser row">
+      <div class="col">
+        <h2 class="name font-weight-bold mb-1">Bruno R. Holanda</h2>
+        <div class="tagline mb-3">Senior Software Engineer</div>
+        <div class="bio mb-4">
+          I'm a software engineer specialised in frontend and backend development for complex scalable web apps. Nowadays, I work applying my experience in leading technical projects in AI.
+        </div>
+        <div class="mb-4 d-flex">
+          <div>
+            <app-button
+              type="primary"
+              [icon]="contactIcon"
+              link="/contact"
+              text="Hire me"
+            ></app-button>
+          </div>
+          <div style="margin-left: 1rem">
+            <app-button
+              type="secondary"
+              [icon]="resumeIcon"
+              link="/resume"
+              text="View Resume"
+            ></app-button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-5 col-lg-5">
+        <img class="profile-image img-fluid mb-3 mb-lg-0 me-md-0" src="avatars/profile.png" alt="profile">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="overview-section p-3 p-lg-5">
+  <div class="container">
+    <h2 class="section-title font-weight-bold mb-3">What I do</h2>
+    <div class="section-intro mb-5">
+      I have more than 11 years of experience, focused on building and leading complex and scalable system development.
+      In 2024 I worked as a professor at the same university where I graduated in Computer Engineering, where I improved my communication and mentoring abilities.
+      My main stack is MEAN (Mongo, Express.js, Angular and Node.js), but I master other stacks with Python/Flask, Java/Springboot and LAMP (Linux, Apache, Mysql and PHP).
+      I have assumed higher-level roles beyond just development, such as Tech Lead and Software Architect.
+      My focus is not just on writing code, but on designing the complete solution for the problem.
+    </div>
+    <div class="row">
+      <div class="col col-4">
+        <app-radar [configuration]="expertiseChart"></app-radar>
+      </div>
+      <div class="col col-4">
+        <app-radar [configuration]="languagesChart"></app-radar>
+      </div>
+      <div class="col col-4">
+        <app-radar [configuration]="talklanguagesChart"></app-radar>
+      </div>
+      <div class="col col-4 mt-6">
+        <app-radar [configuration]="frameworksChart"></app-radar>
+      </div>
+      <div class="col col-4 mt-6">
+        <app-radar [configuration]="aiChart"></app-radar>
+      </div>
+      <div class="col col-4 mt-6">
+        <app-radar [configuration]="aiGenerativeChart"></app-radar>
+      </div>
+    </div>
+  </div>
+</section>

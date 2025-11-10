@@ -1,0 +1,15 @@
+<a
+  class="btn mb-3"
+  routerLink="link"
+  [class.btn-primary]="type === 'primary'"
+  [class.btn-secondary]="type === 'secondary'"
+>
+  @if (icon) {
+    <app-icon
+      class="me-2"
+      [name]="icon"
+      size="xl"
+    ></app-icon>
+  }
+  {{ text }}
+</a>

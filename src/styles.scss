@@ -1,1 +1,270 @@
-/* You can add global styles to this file, and also import other style files */
+// Cores principais
+$sidebar-bg: #1a2332;
+$main-bg: #1f2937;
+$card-bg: #2d3748;
+$primary-color: #5dc9b4;
+$secondary-color: #4a5568;
+$text-primary: #f7fafc;
+$text-secondary: #cbd5e0;
+$border-color: #374151;
+
+// Cores do tema
+$primary: $primary-color;
+$secondary: $secondary-color;
+$success: #48bb78;
+$info: #4299e1;
+$warning: #ed8936;
+$danger: #f56565;
+$light: #4a5568;
+$dark: #1a202c;
+
+// Backgrounds
+$body-bg: $main-bg;
+$body-color: $text-primary;
+
+// Componentes
+$card-bg: $card-bg;
+$card-border-color: $border-color;
+$card-cap-bg: rgba($card-bg, 0.5);
+
+// Borders
+$border-color: $border-color;
+$border-radius: 0.5rem;
+$border-radius-sm: 0.375rem;
+$border-radius-lg: 0.75rem;
+
+// Botões
+$btn-border-radius: $border-radius;
+$btn-border-radius-sm: $border-radius-sm;
+$btn-border-radius-lg: $border-radius-lg;
+$btn-padding-y: 0.625rem;
+$btn-padding-x: 1.25rem;
+
+// Inputs
+$input-bg: #374151;
+$input-disabled-bg: #2d3748;
+$input-border-color: $border-color;
+$input-color: $text-primary;
+$input-placeholder-color: #9ca3af;
+$input-focus-border-color: $primary-color;
+$input-focus-box-shadow: 0 0 0 0.25rem rgba($primary-color, 0.25);
+
+// Navbar
+$navbar-dark-color: $text-secondary;
+$navbar-dark-hover-color: $text-primary;
+$navbar-dark-active-color: $primary-color;
+$navbar-dark-brand-color: $text-primary;
+$navbar-dark-brand-hover-color: $primary-color;
+
+// Links
+$link-color: $primary-color;
+$link-hover-color: lighten($primary-color, 10%);
+$link-decoration: none;
+
+// Tipografia
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-size-base: 1rem;
+$font-weight-base: 400;
+$line-height-base: 1.6;
+$headings-font-weight: 600;
+
+// Espaçamentos
+$spacer: 1rem;
+$spacers: (
+  0: 0,
+  1: $spacer * 0.25,
+  2: $spacer * 0.5,
+  3: $spacer,
+  4: $spacer * 1.5,
+  5: $spacer * 3,
+  6: $spacer * 4,
+  7: $spacer * 5,
+);
+
+// Tabelas
+$table-bg: transparent;
+$table-striped-bg: rgba($card-bg, 0.5);
+$table-hover-bg: rgba($primary-color, 0.1);
+$table-border-color: $border-color;
+$table-color: $text-primary;
+
+// Modais
+$modal-content-bg: $card-bg;
+$modal-content-border-color: $border-color;
+$modal-header-border-color: $border-color;
+$modal-footer-border-color: $border-color;
+
+// Dropdowns
+$dropdown-bg: $card-bg;
+$dropdown-border-color: $border-color;
+$dropdown-link-color: $text-primary;
+$dropdown-link-hover-bg: rgba($primary-color, 0.1);
+$dropdown-link-hover-color: $primary-color;
+$dropdown-link-active-bg: $primary-color;
+$dropdown-link-active-color: $text-primary;
+
+// Tooltips e Popovers
+$tooltip-bg: $sidebar-bg;
+$popover-bg: $card-bg;
+$popover-border-color: $border-color;
+
+@import "bootstrap/scss/bootstrap";
+
+.sidebar {
+  background-color: $sidebar-bg;
+  color: $text-secondary;
+
+  .nav-link {
+    color: $text-secondary;
+    transition: all 0.3s ease;
+
+    &:hover {
+      color: $text-primary;
+      background-color: rgba($primary-color, 0.1);
+    }
+
+    &.active {
+      color: $primary-color;
+      background-color: rgba($primary-color, 0.15);
+    }
+  }
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, $primary-color 0%, darken($primary-color, 5%) 100%);
+  border: none;
+  box-shadow: 0 4px 6px rgba($primary-color, 0.3);
+
+  &:hover {
+    background: linear-gradient(135deg, lighten($primary-color, 5%) 0%, $primary-color 100%);
+    box-shadow: 0 6px 12px rgba($primary-color, 0.4);
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.card {
+  background-color: $card-bg;
+  border: 1px solid $border-color;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+    transform: translateY(-4px);
+  }
+}
+
+.social-icons {
+  .btn-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba($primary-color, 0.2);
+    color: $primary-color;
+    border: none;
+
+    &:hover {
+      background-color: $primary-color;
+      color: white;
+      transform: scale(1.1);
+    }
+  }
+}
+
+.form-switch {
+  .form-check-input {
+    background-color: $secondary-color;
+    border: none;
+
+    &:checked {
+      background-color: $primary-color;
+    }
+  }
+}
+
+.progress {
+  background-color: $secondary-color;
+
+  .progress-bar {
+    background-color: $primary-color;
+  }
+}
+
+.badge {
+  &.bg-primary {
+    background-color: $primary-color !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: $main-bg;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $secondary-color;
+  border-radius: 5px;
+
+  &:hover {
+    background: lighten($secondary-color, 10%);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+// Utilitários adicionais
+.text-muted-custom {
+  color: #9ca3af !important;
+}
+
+.bg-darker {
+  background-color: #1a2332 !important;
+}
+
+.border-custom {
+  border-color: #374151 !important;
+}
+
+:root {
+  /* Cores do template */
+  --sidebar-bg: #1a2332;
+  --main-bg: #1f2937;
+  --card-bg: #2d3748;
+  --primary: #5dc9b4;
+  --secondary: #4a5568;
+  --text-primary: #f7fafc;
+  --text-secondary: #cbd5e0;
+  --border-color: #374151;
+
+  /* Sombras */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.4);
+
+  /* Transições */
+  --transition: all 0.3s ease;
+}

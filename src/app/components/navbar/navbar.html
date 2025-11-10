@@ -1,0 +1,20 @@
+<div class="force-overflow">
+  <h1 class="blog-name pt-lg-4 mb-0">
+    <a routerLink="/" class="no-text-decoration">Bruno R. Holanda</a>
+  </h1>
+  <nav class="navbar navbar-exanded-lg navbar-dark">
+    <div id="navigation" class="d-flex flex-column">
+      <app-profile-card></app-profile-card>
+      <ul class="navbar-nav d-flex flex-column text-start">
+        @for (item of menu(); track $index) {
+          <li class="nav-item">
+            <a class="nav-link" [class.active]="item.active" href="javascript:void(0)" (click)="navgate(item.link)">
+              <app-icon [name]="item.icon" size="1x"></app-icon>
+              {{ item.label }}
+            </a>
+          </li>
+        }
+      </ul>
+    </div>
+  </nav>
+</div>

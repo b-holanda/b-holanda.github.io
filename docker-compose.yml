@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    container_name: b-holanda-app
+    image: b-holanda/b-holanda-app:latest
+    ports:
+      - "4200:4200"
+    volumes:
+      - .:/app:rw

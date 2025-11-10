@@ -1,0 +1,9 @@
+<ul class="social-list list-inline py-2 mx-auto">
+  @for (item of items; track item.icon) {
+    <li class="list-inline-item">
+      <a [href]="item.link" target="_blank">
+        <app-icon [name]="item.icon" size="xl"></app-icon>
+      </a>
+    </li>
+  }
+</ul>
