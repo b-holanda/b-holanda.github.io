@@ -8,7 +8,13 @@
       <ul class="navbar-nav d-flex flex-column text-start">
         @for (item of menu(); track $index) {
           <li class="nav-item">
-            <a class="nav-link" [class.active]="item.active" href="javascript:void(0)" (click)="navgate(item.link)">
+            <a
+              class="nav-link"
+              routerLinkActive="active"
+              routerLink="{{ item.link }}"
+              [routerLinkActiveOptions]="{ exact: true }"
+              ariaCurrentWhenActive="page"
+            >
               <app-icon [name]="item.icon" size="1x"></app-icon>
               {{ item.label }}
             </a>

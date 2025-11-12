@@ -1,1 +1,132 @@
-<p>resume works!</p>
+<section class="cta-section theme-bg-light py-5">
+  <div class="container text-center single-col-max-width">
+    <h2 class="heading mb-3">Online Resume</h2>
+  </div>
+</section>
+<section class="container resume-container px-3 px-lg-5">
+  <article class="resume-wrapper mx-auto theme-bg-light p-5 mb-5 my-5 shadow-lg">
+    <div class="resume-header">
+      <div class="row align-items-center">
+        <div class="resume-title col-12 col-md-6 col-lg-8 col-xl-9">
+          <h2 class="resume-name mb-0 text-uppercase">Bruno R. Holanda</h2>
+          <div class="resume-tagline mb-3 mb-md-0">Senior Software Engineer</div>
+        </div>
+        <div class="resume-contact col-12 col-md-6 col-lg-4 col-xl-3">
+          <ul class="list-unstyled mb-0">
+            <li class="mb-1">
+              <app-icon [name]="email" size="sm" class="me-2"></app-icon>
+              <a class="resume-link" href="mailto:holanda.brbf@gmail.com" target="_blank">holanda.brbf@gmail.com</a>
+            </li>
+            <li class="mb-1">
+              <app-icon [name]="github" size="sm" class="me-2"></app-icon>
+              <a class="resume-link" href="https://github.com/b-holanda" target="_blank">b-holanda</a>
+            </li>
+            <li class="mb-1">
+              <app-icon [name]="linkedin" size="sm" class="me-2"></app-icon>
+              <a class="resume-link" href="https://www.linkedin.com/in/bruno-r-holanda/" target="_blank">bruno-r-holanda</a>
+            </li>
+            <li class="mb-1">
+              <app-icon [name]="locale" size="sm" class="me-2"></app-icon>
+              Sumaré, SP, Brazil
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <hr />
+    <div class="resume-intro py-3">
+      <div class="row align-items-center">
+        <div class="col">
+          <p class="mb-0 text-justify">
+            I am an analytical and creative software engineer with hands‑on experience in system architecture, microservices, and technical leadership. Currently serving as a Software Architect and Tech Lead at Gauge, I specialize in designing scalable, secure, and maintainable web systems aligned with modern architectural principles such as DDD, Clean Architecture, and Hexagonal Design.
+Proven capability to manage cross‑functional teams, communicate effectively with stakeholders, and deliver measurable outcomes:
+Increased API reliability by 40% through event‑driven design.   Reduced response times by 30% through performance optimization and code refactoring.   Mentored developers and led agile processes across distributed teams.
+          </p>
+        </div>
+      </div>
+    </div>
+    <hr />
+    <div class="resume-body">
+      <div class="row">
+        <div class="resume-main col-12 col-lg-8 col-xl-9 pe-0 pe-lg-5">
+          <div class="work-section py-3">
+            <h3 class="text-uppercase resume-section-heading mb-4">
+              Work Experiences
+            </h3>
+            @for (experience of workExperiences; track $index) {
+              <app-work-experience [experience]="experience"></app-work-experience>
+            }
+          </div>
+          <div class="work-section py-3">
+            <h3 class="text-uppercase resume-section-heading mb-4">
+              Publications
+            </h3>
+            @for (publication of publications; track $index) {
+              <app-work-experience [publication]="publication"></app-work-experience>
+            }
+          </div>
+        </div>
+        <aside class="resume-aside col-12 col-lg-4 col-xl-3 px-lg-4 pb-lg-4">
+          <section class="skills-section py-3">
+            <h3 class="text-uppercase resume-section-heading mb-4">
+              Skills
+            </h3>
+            <div class="item">
+              <h4 class="item-title">Technical</h4>
+              <ul class="list-unstyled resume-skills-list">
+                <li class="mb-2">Typescript/Angular/Vue/React</li>
+                <li class="mb-2">Node.JS/Express.JS/Nest.JS</li>
+                <li class="mb-2">Java/Spring boot</li>
+                <li class="mb-2">Python/Flask/Django</li>
+                <li class="mb-2">Numpy/Pandas/Pythorch</li>
+                <li class="mb-2">Mysql/MongoDB/Postgresql/SQL Server</li>
+                <li class="mb-2">PHP/Laravel/Lumen</li>
+                <li class="mb-2">Docker/AWS/GCP/Azure</li>
+                <li class="mb-2">Lead/Scrum/Architecture</li>
+                <li class="mb-2">AEM/N8N/Wordpress</li>
+              </ul>
+            </div>
+            <div class="item">
+              <h4 class="item-title">Professional</h4>
+              <ul class="list-unstyled resume-skills-list">
+                <li class="mb-2">Effective communication</li>
+                <li class="mb-2">Team player</li>
+                <li class="mb-2">Strong problem solver</li>
+                <li class="mb-2">Good time management</li>
+              </ul>
+            </div>
+          </section>
+          <section class="education-section py-3">
+            <h3 class="text-uppercase resume-section-heading mb-4">Education</h3>
+            <ul class="list-unstyled resume-education-list">
+              <li class="mb-3">
+                <div class="resume-degree font-weight-bold">Posgraduate in Business intelligence</div>
+                <div class="resume-degree-org text-muted">Universidade Pitágoras Unopar Anhanguera</div>
+                <div class="resume-degree-time text-muted">2022 - 2023</div>
+              </li>
+              <li class="mb-3">
+                <div class="resume-degree font-weight-bold">Bacharel in Computer Engineering</div>
+                <div class="resume-degree-org text-muted">Universidade Católica Dom Bosco</div>
+                <div class="resume-degree-time text-muted">2014 - 2018</div>
+              </li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </div>
+    <hr />
+  <div class="resume-footer text-center">
+    <ul class="resume-social-list list-inline mx-auto mb-0 d-inline-block text-muted">
+      <li class="list-inline-item mb-lg-0 me-3">
+        <a class="resume-link" href="https://github.com/b-holanda" target="_blank">
+          <app-icon [name]="github" [size]="'xl'"></app-icon>
+          <span class="d-none d-lg-inline-block text-muted">github.com/b-holanda</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  </article>
+</section>
+<footer class="footer text-center py-4">
+  <small class="copyright">&copy; 2025 Bruno R. Holanda. All rights reserved.</small>
+</footer>

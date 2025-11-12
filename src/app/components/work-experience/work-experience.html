@@ -1,0 +1,33 @@
+@if (experience) {
+<div class="item mb-3">
+  <div class="item-heading row align-items-center mb-2">
+    <h4 class="item-title col-12 col-md-6 col-lg-8 mb-2 mb-md-0">{{ experience.position }}</h4>
+    <div class="item-meta col-12 col-md-6 col-lg-4 text-muted text-start text-md-end">{{ experience.company }} | {{ experience.period.start }} - {{ experience.period.end || 'Present' }}</div>
+  </div>
+  <div class="item-content text-justify">
+    <p>{{ experience.description }}</p>
+    @if (experience.tools) {
+      <ul class="resume-list">
+        @for (tool of experience.tools; track $index) {
+          <li>{{ tool }}</li>
+        }
+      </ul>
+    }
+  </div>
+</div>
+}
+
+@if (publication) {
+<div class="item mb-3">
+  <div class="item-heading row align-items-center mb-2">
+    <h4 class="item-title col-12 col-md-6 col-lg-8 mb-2 mb-md-0">{{ publication.title }}</h4>
+    <div class="item-meta col-12 col-md-6 col-lg-4 text-muted text-start text-md-end">{{ publication.publisher }} | {{ publication.year }}</div>
+  </div>
+  <div class="item-content text-justify">
+    <p>{{ publication.description }}</p>
+    @if (publication.link) {
+      <p><a href="{{ publication.link }}" target="_blank" rel="noopener">Read more</a></p>
+    }
+  </div>
+</div>
+}

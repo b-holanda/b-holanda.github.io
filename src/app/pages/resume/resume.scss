@@ -1,0 +1,87 @@
+.cta-section {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    background: none !important;
+
+    & .heading {
+      color: white;
+      font-size: 2rem;
+      font-weight: bold;
+  }
+}
+
+.resume-container {
+    max-width: 1140px;
+}
+
+.resume-wrapper {
+    border: 1px solid rgba(0, 0, 0, 0.025);
+}
+
+.theme-bg-light {
+    background: #151e29;
+}
+
+.resume-name {
+    font-size: 2.75rem;
+    font-weight: 900;
+    letter-spacing: 0.4rem;
+}
+
+.resume-tagline {
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+
+.resume-link {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.resume-intro {
+    font-size: 0.875rem;
+}
+
+*::before {
+    box-sizing: border-box;
+}
+
+.resume-section-heading {
+    position: relative;
+    padding-left: 1rem;
+    font-size: 1.125rem;
+    letter-spacing: 0.15rem;
+}
+
+.resume-section-heading::before {
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 100%;
+    background: #54B689;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.resume-social-list {
+    font-size: 0.75rem;
+}
+
+.text-muted {
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.resume-link {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.item {
+    font-size: 0.875rem;
+}
+
+.item-title {
+    font-size: 1rem;
+}
+
+.resume-education-list, .resume-awards-list {
+    font-size: 0.875rem;
+}

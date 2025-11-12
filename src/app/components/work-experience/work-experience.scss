@@ -1,0 +1,24 @@
+.item-title {
+    font-size: 1rem;
+}
+
+.item-meta {
+    font-size: 0.75rem;
+}
+
+.item-content {
+    font-size: 0.875rem;
+}
+
+.item-content::marker {
+    unicode-bidi: isolate;
+    font-variant-numeric: tabular-nums;
+    text-transform: none;
+    text-indent: 0px !important;
+    text-align: start !important;
+    text-align-last: auto !important;
+}
+
+.text-muted {
+    color: rgba(255, 255, 255, 0.4) !important;
+}

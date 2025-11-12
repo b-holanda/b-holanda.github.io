@@ -10,7 +10,7 @@ import {
   faArrowCircleRight,
   faFileAlt,
   faEnvelopeOpenText,
-  faMailReply
+  faMapPin
 } from '@fortawesome/free-solid-svg-icons'
 
 export const AppIcons = (() => {
@@ -21,7 +21,8 @@ export const AppIcons = (() => {
     laptopCode: faLaptopCode,
     arrayCircleRifht: faArrowCircleRight,
     file: faFileAlt,
-    mail: faEnvelopeOpenText
+    mail: faEnvelopeOpenText,
+    location: faMapPin
   }
 
   Object.freeze(icons)
