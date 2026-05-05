@@ -11,7 +11,7 @@
             <a
               class="nav-link"
               routerLinkActive="active"
-              routerLink="{{ item.link }}"
+              [routerLink]="item.link"
               [routerLinkActiveOptions]="{ exact: true }"
               ariaCurrentWhenActive="page"
             >

@@ -5,10 +5,15 @@ import { Resume } from './pages/resume/resume';
 export const routes: Routes = [
   {
     path: '',
+    pathMatch: 'full',
     component: Home
   },
   {
     path: 'resume',
     component: Resume
+  },
+  {
+    path: '**',
+    redirectTo: ''
   }
 ];
